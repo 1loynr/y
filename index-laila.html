@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AYLEEN — Laila</title>
+  <style>
+    :root {
+      --bg1: #fff1f7;
+      --bg2: #fce7f3;
+      --card: #ffffff;
+      --primary: #db2777;
+      --text: #3b0724;
+      --muted: #831843;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      background-color: var(--bg1);
+      background-image:
+        radial-gradient(circle at 18% 22%, rgba(244, 114, 182, 0.32), transparent 42%),
+        radial-gradient(circle at 82% 78%, rgba(219, 39, 119, 0.22), transparent 45%),
+        repeating-linear-gradient(
+          45deg,
+          rgba(236, 72, 153, 0.04) 0px,
+          rgba(236, 72, 153, 0.04) 12px,
+          transparent 12px,
+          transparent 24px
+        );
+      color: var(--text);
+    }
+    .card {
+      width: 100%;
+      max-width: 420px;
+      background: var(--card);
+      border-radius: 24px;
+      overflow: hidden;
+      box-shadow: 0 22px 50px rgba(219, 39, 119, 0.16);
+      border: 1px solid rgba(244, 114, 182, 0.35);
+    }
+    .banner {
+      background: linear-gradient(135deg, #ec4899, #be185d);
+      color: #ffffff;
+      padding: 28px 20px 48px;
+      text-align: center;
+    }
+    .banner h1 { font-size: 1.85rem; letter-spacing: 2px; }
+    .banner p { margin-top: 6px; font-size: 0.95rem; opacity: 0.95; }
+    .avatar-wrap {
+      display: flex;
+      justify-content: center;
+      margin-top: -42px;
+      margin-bottom: 10px;
+    }
+    .avatar {
+      width: 88px;
+      height: 88px;
+      border-radius: 50%;
+      object-fit: cover;
+      background: #ffffff;
+      border: 4px solid #ffffff;
+      box-shadow: 0 8px 20px rgba(219, 39, 119, 0.25);
+    }
+    .content { padding: 0 22px 22px; }
+    .person { text-align: center; margin-bottom: 14px; }
+    .person h2 { font-size: 1.25rem; color: var(--primary); }
+    .services {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      justify-content: center;
+      margin: 12px 0 20px;
+    }
+    .tag {
+      background: #fdf2f8;
+      color: var(--muted);
+      border: 1px solid #fbcfe8;
+      padding: 5px 10px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+    }
+    .info {
+      background: #fff8fc;
+      border-radius: 14px;
+      padding: 14px;
+      margin-bottom: 18px;
+      font-size: 0.9rem;
+      line-height: 1.7;
+      border: 1px solid #fce7f3;
+    }
+    .actions { display: flex; flex-direction: column; gap: 10px; }
+    .btn {
+      display: block;
+      text-align: center;
+      text-decoration: none;
+      padding: 13px 16px;
+      border-radius: 14px;
+      font-weight: 700;
+      font-size: 0.95rem;
+    }
+    .btn-wa { background: #25d366; color: #ffffff; }
+    .btn-call { background: #fce7f3; color: var(--primary); }
+    .btn-vcf { background: var(--primary); color: #ffffff; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="banner">
+      <h1>AYLEEN</h1>
+      <p>COSMÉTIQUE &amp; pyjama</p>
+    </div>
+    <div class="avatar-wrap">
+      <img class="avatar" src="20261202_224423.jpg" alt="Laila Logo" />
+    </div>
+    <div class="content">
+      <div class="person">
+        <h2>Laila</h2>
+      </div>
+      <div class="services">
+        <span class="tag">Produits cosmétiques</span>
+        <span class="tag">Parfum</span>
+        <span class="tag">Soins visage et corps</span>
+        <span class="tag">Pyjamas femmes</span>
+        <span class="tag">Lingerie et sous-vêtements</span>
+      </div>
+      <div class="info">
+        <div><strong>Phone:</strong> 0666024616</div>
+        <div><strong>Address:</strong> BIR RAMI SUD Résidence WISSAL A coté pharmacie sirene KENITRA</div>
+      </div>
+      <div class="actions">
+        <a class="btn btn-wa" href="https://wa.me/212666024616" target="_blank" rel="noopener">Chat on WhatsApp</a>
+        <a class="btn btn-call" href="tel:+212666024616">Call Now</a>
+        <a class="btn btn-vcf" href="laila.vcf" download="laila.vcf">Save Contact (.vcf)</a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
